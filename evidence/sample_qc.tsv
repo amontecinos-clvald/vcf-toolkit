@@ -1,0 +1,5 @@
+sample	group	candidate_sites	called_candidate	candidate_call_rate	retained_sites	called_retained	retained_call_rate	MISSING_GT	MISSING_DP	LOW_DP	HIGH_DP	MISSING_GQ	LOW_GQ	MISSING_AD	ALLELE_BALANCE
+A1	A	6	6	1	3	3	1	0	0	0	0	0	0	0	0
+A2	A	6	3	0.5	3	1	0.3333333333	0	0	1	0	1	0	0	1
+B1	B	6	5	0.8333333333	3	3	1	0	0	0	0	0	1	0	0
+B2	B	6	3	0.5	3	3	1	0	0	1	0	0	1	1	0

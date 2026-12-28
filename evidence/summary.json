@@ -1,0 +1,65 @@
+{
+  "version": "0.1.0",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-08T16:14:52.572194+00:00",
+  "python": "3.14.4",
+  "inputs": {
+    "vcf": {
+      "path": "PORTFOLIO_ROOT/vcf-toolkit/examples/demo/input.vcf",
+      "sha256": "6c535b01b0363af48c2d6a081e9a690fe24a9b646da18912ec0a7501c63d8fd2"
+    },
+    "samples": {
+      "path": "PORTFOLIO_ROOT/vcf-toolkit/examples/demo/samples.tsv",
+      "sha256": "8fe6865d895d74fca1be897c07571fd24e3968fa63adf25e650b45c82994329a"
+    }
+  },
+  "thresholds": {
+    "min_dp": 8,
+    "max_dp": null,
+    "min_gq": 20,
+    "min_ab": 0.25,
+    "min_qual": 30,
+    "min_call_rate": 0.75,
+    "min_group_call_rate": 0.5,
+    "min_mac": 1,
+    "min_maf": 0,
+    "allow_unfiltered": false
+  },
+  "samples": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
+  "input_samples": 4,
+  "groups": {
+    "A1": "A",
+    "A2": "A",
+    "B1": "B",
+    "B2": "B"
+  },
+  "records": 10,
+  "candidates": 6,
+  "retained": 3,
+  "site_disposition": {
+    "RETAINED": 3,
+    "LOW_CALL_RATE": 2,
+    "LOW_MAC": 1,
+    "LOW_OR_MISSING_QUAL": 1,
+    "NOT_BIALLELIC_SNP": 2,
+    "UPSTREAM_FILTER": 1
+  },
+  "genotype_disposition": {
+    "CALLED": 17,
+    "LOW_DP": 2,
+    "LOW_GQ": 2,
+    "ALLELE_BALANCE": 1,
+    "MISSING_GQ": 1,
+    "MISSING_AD": 1
+  },
+  "notes": [
+    "First exclusion reason per site; first masking reason per candidate genotype.",
+    "Output GT is unphased; INFO rebuilt; input QUAL and FILTER retained.",
+    "Only normalized diploid biallelic A/C/G/T SNPs; excluded sites are recorded, not normalized or split."
+  ]
+}

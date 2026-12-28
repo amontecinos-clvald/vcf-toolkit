@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+demo-results/
+filtered-results/
+indexed-results/
+*.vcf.gz
+*.csi
+*.bcf

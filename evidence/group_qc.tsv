@@ -1,0 +1,13 @@
+chrom	pos	ref	alt	group	samples	called	AC	AN	call_rate	site_disposition
+toy_chr	10	A	G	A	2	2	1	4	1	RETAINED
+toy_chr	10	A	G	B	2	2	3	4	1	RETAINED
+toy_chr	20	C	T	A	2	1	0	2	0.5	RETAINED
+toy_chr	20	C	T	B	2	2	3	4	1	RETAINED
+toy_chr	30	G	A	A	2	2	1	4	1	LOW_CALL_RATE
+toy_chr	30	G	A	B	2	0	0	0	0	LOW_CALL_RATE
+toy_chr	40	T	C	A	2	2	0	4	1	LOW_MAC
+toy_chr	40	T	C	B	2	1	0	2	0.5	LOW_MAC
+toy_chr	90	A	T	A	2	1	0	2	0.5	RETAINED
+toy_chr	90	A	T	B	2	2	3	4	1	RETAINED
+toy_chr	100	C	G	A	2	1	0	2	0.5	LOW_CALL_RATE
+toy_chr	100	C	G	B	2	1	2	2	0.5	LOW_CALL_RATE
